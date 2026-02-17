@@ -15,7 +15,9 @@
     "lint": "bun run --filter '*' lint",
     "knip": "knip",
     "knip:production": "knip --production",
-    "magic": "bun run format && bun run check-types && bun run lint"
+    "magic": "bun run format && bun run check-types && bun run lint",
+    "dev:client": "./use-node22.sh bun run --filter client dev",
+    "dev:server": "./use-node22.sh bun run --filter @sharkord/server dev"
   },
   "devDependencies": {
     "knip": "^5.80.0"
